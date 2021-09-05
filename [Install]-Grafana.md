@@ -1,3 +1,4 @@
+```
 1. grafana 설치
 wget https://dl.grafana.com/oss/release/grafana_7.5.2_amd64.deb
 sudo dpkg -i grafana_7.5.2_amd64.deb
@@ -25,3 +26,4 @@ http://<ip>:3000 으로 grafana 웹페이지에 접속
 
 4. data sources 추가 후 dashboard 추가해서 query문 작성
 참고: https://diyi0t.com/visualize-mqtt-data-with-influxdb-and-grafana/
+```
