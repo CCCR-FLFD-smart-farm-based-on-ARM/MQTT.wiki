@@ -1,3 +1,4 @@
+```
 ## influxDB ##
 1. influxDB install
 wget https://dl.influxdata.com/influxdb/releases/influxdb_1.7.8_amd64.deb
@@ -58,3 +59,4 @@ time                temperature
 1628055209581067008 37.20683309662875
 1628055219592662016 38.82957497180578
 ...
+```
