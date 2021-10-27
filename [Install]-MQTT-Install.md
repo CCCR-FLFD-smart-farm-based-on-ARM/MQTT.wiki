@@ -2,14 +2,14 @@
 1. MQTT install
 # subscriber
 sudo apt install -y python3-pip
-pip install paho-mqtt
+pip3 install paho-mqtt
 sudo apt install -y mosquitto
 sudo apt install -y mosquitto-clients
 sudo apt install -y python3-influxdb
 
 # publisher
 sudo apt install -y python3-pip
-pip install paho-mqtt
+pip3 install paho-mqtt
 sudo snap install mosquitto
 
 2. 명령어로 message 전송
