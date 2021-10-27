@@ -23,7 +23,7 @@ vagrant@pub:~$ mosquitto_pub -h '192.168.56.11' -t 'test/temperature' -m '37.5'
 
 3. 파이썬으로 message 전송
 # sub.py, pub.py 코드 작성 후
-vagrant@sub:~$ python sub.py
-vagrant@pub:~$ python pub.py
----> message가 sub 터미널에 출력됨
+vagrant@sub:~$ python3 sub.py
+vagrant@pub:~$ python3 pub.py
+---> message가 터미널에 출력됨
 ```
